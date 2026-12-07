@@ -1,0 +1,4 @@
+# paper-review run folders contain unpublished papers and reviews
+paper-review-runs/
+__pycache__/
+*.pyc
